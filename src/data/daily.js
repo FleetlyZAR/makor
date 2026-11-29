@@ -962,6 +962,13 @@ export const dailyVerses = {
     story: ["David has just spent thirteen verses admitting that God knows him completely, and his answer is not fear but praise.", "Fearfully and wonderfully made points back to the womb, where, the psalm says, God knit him together. The words carry awe: David stands before his own body as before a work of careful craft, and he gives the credit to the Maker. He does not say he is impressive. He says God's works are marvelous, and that his own soul knows it well. Being known through and through, by the One who made us, turns out to be a reason to worship and not to hide.", "Thank Him today for the person He made you, body and mind, just as you are. Praise is a good place to begin."],
     studyUrl: "/psalms/psalm-139/"
   },
+  "psalm-139-23": {
+    slug: "psalm-139-23",
+    ref: "Psalm 139:23-24",
+    verse: "Search me, O God, and know my heart; test me and know my concerns. See if there is any offensive way in me; lead me in the way everlasting.",
+    story: ["David opens this psalm by saying God has already searched him, and he ends it by asking God to do it again.", "Nothing in between has been hidden. The LORD knows his sitting and his rising, his words before he speaks them, his frame before it was formed. David could have found that frightening. He turns it into a prayer instead: look into my heart, weigh my anxious thoughts, show me any road in me that grieves You, and lead me on the one that lasts. He has just spoken hard words about the wicked; now he asks God to check his own heart too. He does not trust his own verdict on himself. He trusts the One who sees.", "Lent is a good season to pray this slowly. You are asking nothing of God that He does not already know, only that He would show you, and lead you home."],
+    studyUrl: "/psalms/psalm-139/"
+  },
   "psalm-145-18": {
     slug: "psalm-145-18",
     ref: "Psalm 145:18",
@@ -1226,5 +1233,6 @@ export const dailyCalendar = {
   "2027-02-22": "lamentations-3-40",
   "2027-02-23": "mark-1-15",
   "2027-02-24": "isaiah-1-18",
-  "2027-02-25": "hebrews-4-16"
+  "2027-02-25": "hebrews-4-16",
+  "2027-02-26": "psalm-139-23"
 };
