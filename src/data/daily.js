@@ -1088,6 +1088,13 @@ export const dailyVerses = {
     story: ["Paul has just told his readers that the saving word is not far off, not up in heaven or down in the deep, but already on their lips and in their hearts.", "Here is what that word is. To confess Jesus as Lord is to say aloud that He holds the place that belongs to God, and in the Roman world that was a costly thing to say, since Caesar claimed the title for himself. To believe in the heart that God raised Him is to trust that the cross was not the end. The two belong together: the mouth names Him, the heart rests on what God has done. Paul adds that this is offered to everyone, with no one left outside.", "Salvation is not a ladder you climb but a word already near you. Say it, and rest in it."],
     studyUrl: "/romans/the-righteousness-of-faith/"
   },
+  "romans-2-4": {
+    slug: "romans-2-4",
+    ref: "Romans 2:4",
+    verse: "Or do you disregard the riches of His kindness, tolerance, and patience, not realizing that God's kindness leads you to repentance?",
+    story: ["Paul is speaking to the respectable person, the one who nods along while others are condemned and quietly assumes he is safe.", "That person has noticed that judgment has not fallen on him, and he has drawn the wrong conclusion. Paul corrects it. The delay is not approval, and it is not indifference. It is wealth: kindness, tolerance and patience poured out on someone who does the same things he condemns. And that kindness has a direction. It is leading somewhere, toward repentance, a changed mind and a turned life. To shrug at it is to store up the very thing it was meant to spare us.", "Every unpunished day is a gift with a purpose. Let His kindness take you where it is leading."],
+    studyUrl: "/romans/gods-righteous-judgment/"
+  },
   "romans-5-8": {
     slug: "romans-5-8",
     ref: "Romans 5:8",
@@ -1234,5 +1241,6 @@ export const dailyCalendar = {
   "2027-02-23": "mark-1-15",
   "2027-02-24": "isaiah-1-18",
   "2027-02-25": "hebrews-4-16",
-  "2027-02-26": "psalm-139-23"
+  "2027-02-26": "psalm-139-23",
+  "2027-02-27": "romans-2-4"
 };
