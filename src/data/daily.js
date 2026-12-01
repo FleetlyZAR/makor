@@ -1123,6 +1123,13 @@ export const dailyVerses = {
     story: ["Paul reminds Titus, who is leading believers on the island of Crete, of what they were before, and of how they came to be anything else.", "The answer is mercy. God saved us, and not because of any righteous deed we managed. Paul describes it as a washing and a renewal by the Holy Spirit, the language of a new birth. It was done to us rather than by us, which is why no one has grounds to boast and no one is beyond hope. Paul says the same mercy now frees believers to do good and to be gentle with everyone, since gentleness is easier when we remember how we were met.", "You were not saved because you got things right. Carry that mercy into whoever you meet today."],
     studyUrl: "/titus/doing-good-and-avoiding-divisions/"
   },
+  "zechariah-1-3": {
+    slug: "zechariah-1-3",
+    ref: "Zechariah 1:3",
+    verse: "So tell the people that this is what the LORD of Hosts says: \u2018Return to Me, declares the LORD of Hosts, and I will return to you, says the LORD of Hosts.\u2019",
+    story: ["Zechariah's first message reaches a small community home from exile in Babylon, still living among the ruins their fathers' sin had brought, and it opens with an invitation.", "The LORD does not pretend the past was nothing. He names His anger with their fathers plainly, and then He speaks one word: return. The Hebrew shub means to turn the whole life around, and here it runs both ways. They are to turn back to Him, and He will turn back to them. The title LORD of Hosts sounds three times in a single sentence, as if to say that the commander of every army in heaven is the One who is pleading. The fathers would not listen. The children are given the same open door.", "On this Lenten Sunday the first step is small and the promise is large. Turn toward Him today, and you will find Him already turning toward you."],
+    studyUrl: "/zechariah/a-call-to-return-to-the-lord/"
+  },
   "zechariah-9-9": {
     slug: "zechariah-9-9",
     ref: "Zechariah 9:9",
@@ -1242,5 +1249,6 @@ export const dailyCalendar = {
   "2027-02-24": "isaiah-1-18",
   "2027-02-25": "hebrews-4-16",
   "2027-02-26": "psalm-139-23",
-  "2027-02-27": "romans-2-4"
+  "2027-02-27": "romans-2-4",
+  "2027-02-28": "zechariah-1-3"
 };
