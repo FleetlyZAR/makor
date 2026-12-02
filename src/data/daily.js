@@ -654,6 +654,13 @@ export const dailyVerses = {
     story: ["James writes to scattered believers who are under pressure, and he does not tell them to find a way out; he tells them to ask.", "Wisdom here is not cleverness but the skill to live well under trial, and it is a gift. God gives it generously, to all, and without finding fault. He does not scold us for needing help or keep a list of earlier failures. James adds that we should ask in faith, not like a wave tossed by the wind. The promise is plain and the Giver is good, since every good gift comes down from the Father of lights.", "If you do not know what to do today, say so to God. He is glad to be asked."],
     studyUrl: "/james/testing-and-temptation/"
   },
+  "james-4-10": {
+    slug: "james-4-10",
+    ref: "James 4:10",
+    verse: "Humble yourselves before the Lord, and He will exalt you.",
+    story: ["James has just named the quarrels, cravings and divided loyalties tearing at a church, and he closes his call to repentance with a promise rather than a threat.", "The command is in our hands: humble yourselves. James does not say wait to be humbled, but take the low place on purpose, before the Lord, owning the pride and the double heart he has just described. The Greek word for humble, tapeinos, means low, near the ground. Only two verses earlier he quoted the Scripture that God opposes the proud but gives grace to the humble. So the lifting is God's work, not ours. We go down, and He raises up. It is the pattern of Christ Himself, who humbled Himself to the cross and was exalted.", "This Lent, stop trying to lift yourself. Kneel before Him honestly today, and leave the raising to Him."],
+    studyUrl: "/james/friendship-with-the-world/"
+  },
   "james-4-8": {
     slug: "james-4-8",
     ref: "James 4:8",
@@ -1250,5 +1257,6 @@ export const dailyCalendar = {
   "2027-02-25": "hebrews-4-16",
   "2027-02-26": "psalm-139-23",
   "2027-02-27": "romans-2-4",
-  "2027-02-28": "zechariah-1-3"
+  "2027-02-28": "zechariah-1-3",
+  "2027-03-01": "james-4-10"
 };
