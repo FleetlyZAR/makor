@@ -479,6 +479,13 @@ export const dailyVerses = {
     story: ["Moses is a hundred and twenty years old, shut out of the land, and he is handing his people to a younger man.", "He tells Joshua what he himself could not carry across the Jordan: the LORD will go ahead of him. God leads, God stays, and God does not walk away. Moses does not promise that the way will be easy; the Canaanite cities are still there. He promises Someone. That is why fear and discouragement can be put down. Joshua's courage is borrowed from the One who goes first, and the same promise is echoed to every believer in Hebrews 13.", "Wherever you are being sent today, remember who has already gone ahead. You will not arrive alone."],
     studyUrl: "/deuteronomy/joshua-succeeds-moses/"
   },
+  "deuteronomy-4-29": {
+    slug: "deuteronomy-4-29",
+    ref: "Deuteronomy 4:29",
+    verse: "But if from there you will seek the LORD your God, you will find Him if you seek Him with all your heart and with all your soul.",
+    story: ["Before Israel has even crossed the Jordan, Moses warns them that idols will one day carry them into exile, and then he speaks of what can still happen there.", "The words from there are the surprise. Moses pictures his people scattered among the nations, far from the land, serving gods of wood and stone that cannot see or hear. Yet even in that place the door is not shut. If they seek the LORD their God, they will find Him. The condition is not distance travelled or ritual restored, but a whole heart and a whole soul turned back to Him. Two verses later Moses gives the reason: the LORD is a merciful God who will not abandon them or forget His covenant.", "Wherever you have wandered, you can seek Him from there. This Lent, turn toward Him with your whole heart today; He has promised to be found."],
+    studyUrl: "/deuteronomy/moses-calls-israel-to-obedience/"
+  },
   "esther-4-14": {
     slug: "esther-4-14",
     ref: "Esther 4:14",
@@ -1258,5 +1265,6 @@ export const dailyCalendar = {
   "2027-02-26": "psalm-139-23",
   "2027-02-27": "romans-2-4",
   "2027-02-28": "zechariah-1-3",
-  "2027-03-01": "james-4-10"
+  "2027-03-01": "james-4-10",
+  "2027-03-02": "deuteronomy-4-29"
 };
