@@ -815,6 +815,13 @@ export const dailyVerses = {
     story: ["Simeon had waited his whole life in the temple, and one afternoon a young couple walked in with their firstborn.", "He takes the child in his arms and speaks as a sentry finally relieved of his watch. The Lord has kept His promise, so Simeon may depart in peace. The reason is not a doctrine but a person: his own eyes have seen God's salvation. A baby brought with the offering of the poor is the rescue Israel has longed for, and an old man is content to go now that he has held it.", "Faith waits, sometimes for years. When the waiting is long, remember that God keeps His word on His own good schedule."],
     studyUrl: "/luke/the-presentation-and-the-boy-jesus/"
   },
+  "luke-9-51": {
+    slug: "luke-9-51",
+    ref: "Luke 9:51",
+    verse: "As the day of His ascension approached, Jesus resolutely set out for Jerusalem.",
+    story: ["Fresh from the mountain where His face shone, Jesus turns that same face toward the city where He will die.", "Luke marks a hinge in his Gospel here. Moses and Elijah have just spoken with Jesus about the departure He would accomplish at Jerusalem, and now He sets out to accomplish it. The Greek says He set His face, the language of the Servant in Isaiah who sets His face like flint and is not ashamed. No one drives Him there. He goes knowing the cross lies on the road, and He goes because beyond it lies His taking up into glory. Every step south is a step He chooses for us.", "Whatever this day asks of you, the One you follow has already walked a harder road on purpose. Set your face after His."],
+    studyUrl: "/luke/the-transfiguration-and-the-call-to-follow/"
+  },
   "malachi-4-2": {
     slug: "malachi-4-2",
     ref: "Malachi 4:2",
@@ -1266,5 +1273,6 @@ export const dailyCalendar = {
   "2027-02-27": "romans-2-4",
   "2027-02-28": "zechariah-1-3",
   "2027-03-01": "james-4-10",
-  "2027-03-02": "deuteronomy-4-29"
+  "2027-03-02": "deuteronomy-4-29",
+  "2027-03-03": "luke-9-51"
 };
