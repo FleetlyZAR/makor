@@ -969,6 +969,13 @@ export const dailyVerses = {
     story: ["The singer has come through the narrow place, near death and surrounded, and now he walks up to the temple gates with a day he can hardly believe.", "The psalm has just spoken of the stone the builders threw away becoming the cornerstone, and this verse is the response. The day is not praised because it was easy or because we earned it. It is the LORD's own doing, handed over as a gift. Christians have long heard Christ in the rejected stone, and so the rejoicing here has a deeper floor than a good mood. The verse speaks in the plural: we will rejoice. It is a song for the gathered people as much as for one heart.", "Before the first message arrives, receive this day as given. Gladness can begin with simply saying whose it is."],
     studyUrl: "/psalms/psalm-118/"
   },
+  "psalm-130-3": {
+    slug: "psalm-130-3",
+    ref: "Psalm 130:3-4",
+    verse: "If You, O LORD, kept track of iniquities, then who, O Lord, could stand? But with You there is forgiveness, so that You may be feared.",
+    story: ["The pilgrim singing this psalm is calling from the depths, and the first thing he admits is that he has no case to plead.", "If the LORD kept a ledger of every wrong, no one could stand before Him; not the worst of us, not the best. But the psalm turns on one word: with Him there is forgiveness. The Hebrew word, selichah, is the warm language of pardon, guilt wiped away. And the result is surprising. Mercy does not make God smaller in our eyes; it makes us fear Him rightly, drawing near in awe instead of running. The cross is where that ledger was settled for good.", "Bring Him the record you cannot clear. He has not kept it to hold against you."],
+    studyUrl: "/psalms/psalm-130/"
+  },
   "psalm-130-5": {
     slug: "psalm-130-5",
     ref: "Psalm 130:5",
@@ -1274,5 +1281,6 @@ export const dailyCalendar = {
   "2027-02-28": "zechariah-1-3",
   "2027-03-01": "james-4-10",
   "2027-03-02": "deuteronomy-4-29",
-  "2027-03-03": "luke-9-51"
+  "2027-03-03": "luke-9-51",
+  "2027-03-04": "psalm-130-3"
 };
