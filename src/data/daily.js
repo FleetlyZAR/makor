@@ -927,6 +927,13 @@ export const dailyVerses = {
     story: ["Paul quotes what is probably an early hymn about Christ, and the turning point is a single verb: emptied.", "The One who shared the form of God did not lose His deity; He set aside the privileges of display and took the form of a servant. He was made in human likeness, a real body, hunger, tiredness and all. Paul is not offering a puzzle to solve. He is holding up the pattern for a community: the Lord of all chose the lowest place for the sake of others.", "When you are tempted to insist on your own way today, look at Him. Humility is not weakness, but the shape of Christ."],
     studyUrl: "/philippians/the-mind-of-christ/"
   },
+  "philippians-2-8": {
+    slug: "philippians-2-8",
+    ref: "Philippians 2:8",
+    verse: "And being found in appearance as a man, He humbled Himself and became obedient to death, even death on a cross.",
+    story: ["Paul is writing to a proud Roman colony, and he points them to the lowest place a man could go.", "The Son who shared the very nature of God did not stop descending once He became a man. He bowed lower still: He humbled Himself, chose obedience, and kept obeying all the way to death. Then Paul adds the hardest word of all, a cross. Rome kept that death for slaves and rebels and spared its own citizens from it. The Lord of glory took it willingly, not as a victim of events but as the Servant doing His Father's will, and on that road He carried our sin.", "This is the mind Paul asks us to share. Walk toward the cross this Lent by choosing one quiet act of humble obedience today."],
+    studyUrl: "/philippians/the-mind-of-christ/"
+  },
   "philippians-3-13": {
     slug: "philippians-3-13",
     ref: "Philippians 3:13-14",
@@ -1282,5 +1289,6 @@ export const dailyCalendar = {
   "2027-03-01": "james-4-10",
   "2027-03-02": "deuteronomy-4-29",
   "2027-03-03": "luke-9-51",
-  "2027-03-04": "psalm-130-3"
+  "2027-03-04": "psalm-130-3",
+  "2027-03-05": "philippians-2-8"
 };
