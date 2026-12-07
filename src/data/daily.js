@@ -570,6 +570,13 @@ export const dailyVerses = {
     story: ["For a people who knew the temple veil and the trembling of the high priest once a year, this is an astonishing invitation.", "The writer has just shown us Jesus, the great high priest who has passed through the heavens and yet was tempted in every way we are, without sin. He does not watch our weakness from a distance; He feels it alongside us. So the throne of God, which we might expect to be a seat of judgment, has become a throne of grace. The word for confidence means freedom of speech: we come not cowering but speaking plainly, as welcome children. There we receive mercy for what we have done, and grace timed for the hour we are in.", "Whatever you carry into this morning, take it to Him. The way to the throne is open, and He already understands."],
     studyUrl: "/hebrews/our-great-high-priest/"
   },
+  "hosea-6-1": {
+    slug: "hosea-6-1",
+    ref: "Hosea 6:1",
+    verse: "Come, let us return to the LORD. For He has torn us to pieces, but He will heal us; He has wounded us, but He will bind up our wounds.",
+    story: ["In a book full of a broken marriage and a wandering people, Israel suddenly speaks the right words: come, let us go home.", "The Hebrew word is shuv, to turn around, the prophets' great word for repentance. Israel sees that the wounds they carry came from God's own hand, and that the same hand is the only one that can heal them. He tears so that He may mend; He strikes so that He may bind up. Yet God answers that their loyalty is like morning mist, gone by noon. The return He wants is of the heart, not only the lips, and it rests on a God who keeps His word.", "Whatever has torn you this week, bring it back to the One who binds wounds. Turn to Him with more than words, and keep turning."],
+    studyUrl: "/hosea/a-call-to-return/"
+  },
   "hosea-6-3": {
     slug: "hosea-6-3",
     ref: "Hosea 6:3",
@@ -1290,5 +1297,6 @@ export const dailyCalendar = {
   "2027-03-02": "deuteronomy-4-29",
   "2027-03-03": "luke-9-51",
   "2027-03-04": "psalm-130-3",
-  "2027-03-05": "philippians-2-8"
+  "2027-03-05": "philippians-2-8",
+  "2027-03-06": "hosea-6-1"
 };
