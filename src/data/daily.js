@@ -731,6 +731,13 @@ export const dailyVerses = {
     story: ["Standing outside a sealed tomb, with Lazarus four days dead, Jesus says something no teacher had said before.", "Martha believed in a resurrection on the last day. Jesus moves it from a distant event to a Person standing in front of her: He is the resurrection and the life. Those who trust Him will live even after they die. Death is real enough that Jesus wept at the grave, yet it does not have the final word over anyone who belongs to Him.", "If you are grieving, or afraid of your own ending, bring it to Him. He is not only able to help; He is the answer."],
     studyUrl: "/john/the-raising-of-lazarus/"
   },
+  "john-12-24": {
+    slug: "john-12-24",
+    ref: "John 12:24",
+    verse: "Truly, truly, I tell you, unless a kernel of wheat falls to the ground and dies, it remains only a seed. But if it dies, it bears much fruit.",
+    story: ["Some Greeks have come to Passover asking to see Jesus, and He answers with a picture from every farmer's field.", "His hour has come, He says, the hour long promised in John's Gospel. A kernel kept safe in the hand stays alone; only when it is buried and gives itself up does it break open into a harvest. Jesus is speaking of His own death. He will not be glorified by escaping the grave but by going into it, and from that one death will come a great crop of people drawn to Him from every nation, those Greeks among them.", "Whatever you are asked to lay down for Him this Lent, it is not wasted. In His hands a buried seed becomes fruit."],
+    studyUrl: "/john/the-anointing-and-the-triumphal-entry/"
+  },
   "john-13-34": {
     slug: "john-13-34",
     ref: "John 13:34",
@@ -1298,5 +1305,6 @@ export const dailyCalendar = {
   "2027-03-03": "luke-9-51",
   "2027-03-04": "psalm-130-3",
   "2027-03-05": "philippians-2-8",
-  "2027-03-06": "hosea-6-1"
+  "2027-03-06": "hosea-6-1",
+  "2027-03-07": "john-12-24"
 };
