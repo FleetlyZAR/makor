@@ -640,6 +640,13 @@ export const dailyVerses = {
     story: ["The city lies in ruins, and a runner is seen far off on the mountains, carrying word that the war is over.", "Isaiah is thinking of a messenger who crosses the hills to bring news of victory to people waiting behind broken walls. His feet are called beautiful because of what he carries: peace, good tidings, salvation. The message itself is short and enormous, that Zion's God reigns. Captivity does not have the last word, because the King has not left His throne. Paul later applies these words to everyone who carries the gospel.", "You may be the messenger today. A kind word, a true word, a word of hope can travel further than you expect."],
     studyUrl: "/isaiah/everlasting-salvation-for-zion/"
   },
+  "isaiah-55-7": {
+    slug: "isaiah-55-7",
+    ref: "Isaiah 55:7",
+    verse: "Let the wicked man forsake his own way and the unrighteous man his own thoughts; let him return to the LORD, that He may have compassion, and to our God, for He will freely pardon.",
+    story: ["Right after the Servant has borne the sins of many, Isaiah throws the doors open and calls every thirsty soul to come.", "The call has two movements. First a turning away: the wicked leave their own road, and the unrighteous let go of their own way of thinking, the plans and excuses they have trusted. Then a turning toward: they come back to the LORD. And the welcome is already waiting. He will have compassion; He will freely pardon, abundantly and without price, because the Servant of chapter 53 has already paid. God's thoughts are higher than ours here too: we expect a slow and grudging mercy, and He gives a full one.", "Whatever road you need to leave this Lent, turn and come home. The pardon is larger than the wandering."],
+    studyUrl: "/isaiah/an-invitation-to-the-thirsty/"
+  },
   "isaiah-60-1": {
     slug: "isaiah-60-1",
     ref: "Isaiah 60:1",
@@ -1306,5 +1313,6 @@ export const dailyCalendar = {
   "2027-03-04": "psalm-130-3",
   "2027-03-05": "philippians-2-8",
   "2027-03-06": "hosea-6-1",
-  "2027-03-07": "john-12-24"
+  "2027-03-07": "john-12-24",
+  "2027-03-08": "isaiah-55-7"
 };
