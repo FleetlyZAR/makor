@@ -899,6 +899,13 @@ export const dailyVerses = {
     story: ["Only days before the cross, a lawyer tests Jesus with a trap disguised as a question: which commandment matters most?", "Jesus answers from Deuteronomy, the great Shema that every Jewish child knew. Love the Lord your God with everything: heart, soul, and mind. He leaves nothing in reserve, no corner of the person that God may not have. This is not a feeling to be summoned but a whole life turned toward the One who first loved us and invited us to His feast.", "Notice what is holding back a piece of you today, and hand it over. He asks for all of it because He gave all of Himself."],
     studyUrl: "/matthew/the-wedding-banquet/"
   },
+  "matthew-26-39": {
+    slug: "matthew-26-39",
+    ref: "Matthew 26:39",
+    verse: "Going a little farther, He fell facedown and prayed, \u201cMy Father, if it is possible, let this cup pass from Me. Yet not as I will, but as You will.\u201d",
+    story: ["In a garden of olive presses on the night He was betrayed, Jesus leaves His closest friends behind and goes a little farther alone.", "He falls to the ground and calls God My Father. The cup He asks to be spared is the cup the prophets spoke of: the judgment due to sinners. His sorrow is real, and He does not hide it. Yet He does not stop at the request. He places His own will under the Father's, and in that surrender He chooses the cross. What Adam refused in a garden, the Son gives in a garden: obedience, for us.", "Bring God your honest fear today, and then pray the words He prayed. Not as I will, but as You will."],
+    studyUrl: "/matthew/gethsemane-and-the-arrest/"
+  },
   "matthew-4-19": {
     slug: "matthew-4-19",
     ref: "Matthew 4:19",
@@ -1314,5 +1321,6 @@ export const dailyCalendar = {
   "2027-03-05": "philippians-2-8",
   "2027-03-06": "hosea-6-1",
   "2027-03-07": "john-12-24",
-  "2027-03-08": "isaiah-55-7"
+  "2027-03-08": "isaiah-55-7",
+  "2027-03-09": "matthew-26-39"
 };
