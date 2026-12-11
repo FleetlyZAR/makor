@@ -528,6 +528,13 @@ export const dailyVerses = {
     story: ["Paul has just listed the works of the flesh, a long and ugly catalogue, and now he turns to a single, quiet word: fruit.", "Notice that it is fruit and not a list of achievements. Fruit grows. A branch does not strain to produce it; it stays joined to the vine and the life flows through. The nine qualities Paul names, from love to self-control, describe the character of Christ forming in those who belong to Him and walk in step with the Spirit. Paul ends with a dry, almost smiling remark: against such things there is no law. No one has ever needed a rule to forbid kindness.", "You cannot force fruit into season. Stay close to Christ today, and let the Spirit grow what He will."],
     studyUrl: "/galatians/walking-by-the-spirit/"
   },
+  "genesis-22-8": {
+    slug: "genesis-22-8",
+    ref: "Genesis 22:8",
+    verse: "Abraham answered, \u201cGod Himself will provide the lamb for the burnt offering, my son.\u201d And the two walked on together.",
+    story: ["Halfway up Mount Moriah, a boy carrying the firewood asks the one question his father can hardly bear to answer.", "Isaac can see the fire and the wood, but no lamb. Abraham's reply is both a confession and a hope: God Himself will see to it. In Hebrew the word for provide is the word for see; God sees the need before His people reach it. On that mountain a ram dies in Isaac's place, and Abraham names the spot The LORD Will Provide. Centuries later God did not withhold His own Son, the Lamb He had seen to all along. Father and son kept walking, together, trusting what they could not yet see.", "Whatever you are carrying up the hill today, you can walk on with the same answer: God will provide."],
+    studyUrl: "/genesis/the-binding-of-isaac/"
+  },
   "genesis-3-15": {
     slug: "genesis-3-15",
     ref: "Genesis 3:15",
@@ -1322,5 +1329,6 @@ export const dailyCalendar = {
   "2027-03-06": "hosea-6-1",
   "2027-03-07": "john-12-24",
   "2027-03-08": "isaiah-55-7",
-  "2027-03-09": "matthew-26-39"
+  "2027-03-09": "matthew-26-39",
+  "2027-03-10": "genesis-22-8"
 };
