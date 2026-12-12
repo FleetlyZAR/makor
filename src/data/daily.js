@@ -1165,6 +1165,13 @@ export const dailyVerses = {
     story: ["Paul is speaking to the respectable person, the one who nods along while others are condemned and quietly assumes he is safe.", "That person has noticed that judgment has not fallen on him, and he has drawn the wrong conclusion. Paul corrects it. The delay is not approval, and it is not indifference. It is wealth: kindness, tolerance and patience poured out on someone who does the same things he condemns. And that kindness has a direction. It is leading somewhere, toward repentance, a changed mind and a turned life. To shrug at it is to store up the very thing it was meant to spare us.", "Every unpunished day is a gift with a purpose. Let His kindness take you where it is leading."],
     studyUrl: "/romans/gods-righteous-judgment/"
   },
+  "romans-3-23": {
+    slug: "romans-3-23",
+    ref: "Romans 3:23-24",
+    verse: "for all have sinned and fall short of the glory of God, and are justified freely by His grace through the redemption that is in Christ Jesus.",
+    story: ["Paul has spent nearly three chapters closing every door, until Jew and Gentile alike stand silent before God.", "Then the turn comes. There is no distinction: all have sinned, and all keep falling short of the glory God made us to reflect. Yet the very same people are declared righteous freely, as a gift with no price attached. The word redemption tells us why it can be free: it is the language of a ransom paid to set a slave at liberty. Justification costs us nothing because it cost Christ His own blood, offered once at the cross.", "You do not have to earn your way back to God this Lent. Come with empty hands and receive what Christ has already paid for."],
+    studyUrl: "/romans/righteousness-through-faith/"
+  },
   "romans-5-8": {
     slug: "romans-5-8",
     ref: "Romans 5:8",
@@ -1330,5 +1337,6 @@ export const dailyCalendar = {
   "2027-03-07": "john-12-24",
   "2027-03-08": "isaiah-55-7",
   "2027-03-09": "matthew-26-39",
-  "2027-03-10": "genesis-22-8"
+  "2027-03-10": "genesis-22-8",
+  "2027-03-11": "romans-3-23"
 };
