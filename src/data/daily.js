@@ -1067,6 +1067,13 @@ export const dailyVerses = {
     story: ["David has just spoken of seeing the goodness of the LORD, and then he turns and speaks to his own heart.", "He says wait twice, and between the two he says be strong. The psalm does not pretend that fear is gone; enemies are still near and David still needs help. Yet waiting here is not drifting. It is a settled courage that keeps looking to the LORD because the LORD is the light and salvation named at the start of the psalm. God's goodness is worth the delay.", "If you are tired of waiting, talk to your own heart as David did, and say it a second time."],
     studyUrl: "/psalms/psalm-027/"
   },
+  "psalm-32-5": {
+    slug: "psalm-32-5",
+    ref: "Psalm 32:5",
+    verse: "Then I acknowledged my sin to You and did not hide my iniquity. I said, \"I will confess my transgressions to the LORD,\" and You forgave the guilt of my sin. Selah",
+    story: ["David remembers a season when he said nothing about his sin, and his body paid for the silence.", "Before this verse his bones wasted away and God's hand pressed on him day and night. Then came the turn. He brought his sin out into the open, hid none of it, and told the LORD plainly what he had done. The Hebrew word behind acknowledged carries the sense of casting off pretense. And the answer came at once: the guilt itself was forgiven, not just the act excused. Paul later points to this psalm to show that God counts righteous the one who trusts Him, a gift sealed at the cross.", "Whatever you have kept quiet, you can say it to Him today. He is not waiting to crush you; He is waiting to forgive."],
+    studyUrl: "/psalms/psalm-032/"
+  },
   "psalm-32-8": {
     slug: "psalm-32-8",
     ref: "Psalm 32:8",
@@ -1338,5 +1345,6 @@ export const dailyCalendar = {
   "2027-03-08": "isaiah-55-7",
   "2027-03-09": "matthew-26-39",
   "2027-03-10": "genesis-22-8",
-  "2027-03-11": "romans-3-23"
+  "2027-03-11": "romans-3-23",
+  "2027-03-12": "psalm-32-5"
 };
