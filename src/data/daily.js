@@ -731,6 +731,13 @@ export const dailyVerses = {
     story: ["John's Gospel makes its boldest claim in a handful of words: the One who was with God from the beginning became one of us.", "The Word took on flesh, a real body that could hunger and tire, and made His dwelling among us. The verb recalls the tabernacle, where God once lived in a tent among His people. John says we have seen His glory, the glory of the one and only Son from the Father. It was full of grace and truth. The unseen God has made Himself known in a person.", "Christmas Day is not about a distant God. He came close enough to be seen and touched. Welcome Him."],
     studyUrl: "/john/the-word-became-flesh/"
   },
+  "john-1-29": {
+    slug: "john-1-29",
+    ref: "John 1:29",
+    verse: "The next day John saw Jesus coming toward him and said, \u201cLook, the Lamb of God, who takes away the sin of the world!",
+    story: ["By the Jordan, a prophet with crowds of his own sees a stranger walking toward him and turns every eye away from himself.", "John the Baptist had drawn people from all over Judea to the river, yet his whole task was to point beyond himself. When Jesus appears, John gives Him a title no one expected for the Messiah: the Lamb of God. Israel knew what lambs were for. At Passover a lamb died so that a household could live, and Isaiah had spoken of one led like a lamb to the slaughter, bearing the sins of many. From the opening page of his Gospel, John is telling us that this King has come to die, and that the sin He carries away is not one nation's but the world's.", "Whatever you are carrying into this day, look where John looked. The Lamb did not come to add to its weight; He came to take it away."],
+    studyUrl: "/john/johns-testimony-and-the-first-disciples/"
+  },
   "john-10-10": {
     slug: "john-10-10",
     ref: "John 10:10",
@@ -1346,5 +1353,6 @@ export const dailyCalendar = {
   "2027-03-09": "matthew-26-39",
   "2027-03-10": "genesis-22-8",
   "2027-03-11": "romans-3-23",
-  "2027-03-12": "psalm-32-5"
+  "2027-03-12": "psalm-32-5",
+  "2027-03-13": "john-1-29"
 };
