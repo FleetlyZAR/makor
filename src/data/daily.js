@@ -647,6 +647,13 @@ export const dailyVerses = {
     story: ["The city lies in ruins, and a runner is seen far off on the mountains, carrying word that the war is over.", "Isaiah is thinking of a messenger who crosses the hills to bring news of victory to people waiting behind broken walls. His feet are called beautiful because of what he carries: peace, good tidings, salvation. The message itself is short and enormous, that Zion's God reigns. Captivity does not have the last word, because the King has not left His throne. Paul later applies these words to everyone who carries the gospel.", "You may be the messenger today. A kind word, a true word, a word of hope can travel further than you expect."],
     studyUrl: "/isaiah/everlasting-salvation-for-zion/"
   },
+  "isaiah-53-6": {
+    slug: "isaiah-53-6",
+    ref: "Isaiah 53:6",
+    verse: "We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all.",
+    story: ["Isaiah's song of the suffering Servant pauses here for a confession, and the prophet puts himself inside it with everyone else.", "No one is left out of the first line: all of us wandered, each down a road of our own choosing, like sheep that drift off one by one until the flock is scattered. Then the sentence turns. The Hebrew word for iniquity carries both the wrong and the guilt it leaves behind, and the LORD makes that whole weight fall and meet upon one Person. Our sin is not waved away; it is carried, by the Servant whom the New Testament names as Jesus, the Good Shepherd who lays down His life for the sheep.", "Whatever road you have wandered down, the weight of it has already been laid on Him. Turn back, and walk home lighter."],
+    studyUrl: "/isaiah/the-suffering-servant/"
+  },
   "isaiah-55-7": {
     slug: "isaiah-55-7",
     ref: "Isaiah 55:7",
@@ -1354,5 +1361,6 @@ export const dailyCalendar = {
   "2027-03-10": "genesis-22-8",
   "2027-03-11": "romans-3-23",
   "2027-03-12": "psalm-32-5",
-  "2027-03-13": "john-1-29"
+  "2027-03-13": "john-1-29",
+  "2027-03-14": "isaiah-53-6"
 };
