@@ -374,6 +374,13 @@ export const dailyVerses = {
     story: ["John writes to people who already walk with Christ, and he still tells them to speak their sins out loud.", "The promise rests on character, not on our performance. If we agree with God about what we have done, He is faithful to His word and just in how He deals with it, because Christ has already borne the cost. He forgives the debt and then goes further, washing away the stain that wrongdoing leaves behind. Hiding keeps us in the dark; confessing brings us into the light.", "Whatever you have been carrying, name it to Him this morning, plainly. He is already faithful."],
     studyUrl: "/1-john/walking-in-the-light/"
   },
+  "1-john-4-10": {
+    slug: "1-john-4-10",
+    ref: "1 John 4:10",
+    verse: "And love consists in this: not that we loved God, but that He loved us and sent His Son as the atoning sacrifice for our sins.",
+    story: ["An old apostle, writing to churches he loves, stops to say exactly what love is, and his answer does not begin with us.", "John looks for love at its source and finds it in God, not in our feelings toward Him. We did not reach up first; He reached down. He sent His one and only Son, and sent Him as the atoning sacrifice, the offering that covers sin and turns away the judgment it deserves. So love here is not a mood but a costly act. The cross is where God defines the word.", "Before you try to love well today, rest in being loved first. Everything we give flows from what He has already given."],
+    studyUrl: "/1-john/god-is-love/"
+  },
   "1-john-4-19": {
     slug: "1-john-4-19",
     ref: "1 John 4:19",
@@ -421,6 +428,13 @@ export const dailyVerses = {
     ref: "2 Corinthians 5:17",
     verse: "Therefore if anyone is in Christ, he is a new creation. The old has passed away. Behold, the new has come!",
     story: ["Paul writes this to a church that has treated him badly, and it comes in the middle of his appeal to be reconciled to God.", "To be in Christ is to be joined to Him, and the result is a new creation, a fresh act of God like the first morning of the world. The old, with its guilt and its way of sizing people up by outward things, has passed. Something new has come. Paul does not say the person is merely improved. He says God has done something, because He has reconciled us to Himself through Christ and no longer counts our sins against us.", "You are not what you were. When an old accusation speaks this morning, answer it with what God has made new."],
+    studyUrl: "/2-corinthians/the-ministry-of-reconciliation/"
+  },
+  "2-corinthians-5-21": {
+    slug: "2-corinthians-5-21",
+    ref: "2 Corinthians 5:21",
+    verse: "God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God.",
+    story: ["Paul has just begged the Corinthians to be reconciled to God, and now he shows the ground he stands on.", "Jesus knew no sin; He never once stepped out of line with His Father. Yet God made Him to be sin on our behalf, treating Him as the bearer of all we had done. The purpose follows: that in Him we might become the righteousness of God. This is the great exchange at the heart of the gospel. Our guilt went to Him, His standing comes to us, and God Himself is the one who arranged it.", "You do not have to earn your way back to God today. In Christ, you are already counted right with Him."],
     studyUrl: "/2-corinthians/the-ministry-of-reconciliation/"
   },
   "2-corinthians-7-10": {
@@ -492,6 +506,13 @@ export const dailyVerses = {
     verse: "For if you remain silent at this time, relief and deliverance for the Jews will arise from another place, but you and your father\u2019s house will perish. And who knows if perhaps you have come to the kingdom for such a time as this?\u201d",
     story: ["Esther sits in the palace as queen, safe behind its walls, while her cousin Mordecai sends word that her people are marked for death.", "Mordecai is blunt. Her silence will not save her, and rescue for the Jews will come from somewhere regardless. Yet he does not say God is absent; the book never names Him, and still it keeps showing His hand in the timing of events. Esther had not planned her position, and Mordecai asks her to see it as placed. Her answer a few verses later is one of the bravest in the Bible: she will go to the king, and if she perishes, she perishes. Courage here is fear that acts anyway.", "You may be sitting exactly where someone needs you. Ask what this place, this week, is for."],
     studyUrl: "/esther/for-such-a-time-as-this/"
+  },
+  "exodus-12-13": {
+    slug: "exodus-12-13",
+    ref: "Exodus 12:13",
+    verse: "The blood on the houses where you are staying will distinguish them; when I see the blood, I will pass over you. No plague will fall on you to destroy you when I strike the land of Egypt.",
+    story: ["On the night Egypt is struck, the only thing that separates one house from another is a smear of blood on the doorframe.", "The LORD tells Israel to kill a lamb without blemish and mark their doors with its blood. When He goes through the land in judgment, He will see the blood and pass over that house. Safety does not rest on who lives inside or how good they are, but on the blood applied. The Hebrew word pesach, to pass over or spare, names both the act and the feast, and Paul later calls Christ our Passover lamb.", "As Lent walks toward the cross, take shelter where Israel did. You are kept not by your record but by the blood of the Lamb."],
+    studyUrl: "/exodus/the-passover/"
   },
   "exodus-14-14": {
     slug: "exodus-14-14",
@@ -1362,5 +1383,8 @@ export const dailyCalendar = {
   "2027-03-11": "romans-3-23",
   "2027-03-12": "psalm-32-5",
   "2027-03-13": "john-1-29",
-  "2027-03-14": "isaiah-53-6"
+  "2027-03-14": "isaiah-53-6",
+  "2027-03-15": "1-john-4-10",
+  "2027-03-16": "exodus-12-13",
+  "2027-03-17": "2-corinthians-5-21"
 };
