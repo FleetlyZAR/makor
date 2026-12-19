@@ -661,6 +661,13 @@ export const dailyVerses = {
     story: ["God is speaking to a people who know water and fire from hard experience, exiles who have lost their land and wonder if they have lost Him too.", "The promise does not say the waters will never rise or that the flames will never come. It says that when we pass through them, He will be there, and they will not finish us. Just before this, the LORD says He has redeemed them and called them by name, and just after, He calls Himself their Savior. The presence comes first, and the rescue rests on who He is. Many believers have found, in the deep places, that He walked there before them.", "Whatever you are walking through, you are not walking alone. Say His name and keep going."],
     studyUrl: "/isaiah/israels-only-savior/"
   },
+  "isaiah-50-7": {
+    slug: "isaiah-50-7",
+    ref: "Isaiah 50:7",
+    verse: "Because the Lord GOD helps Me, I have not been disgraced; therefore I have set My face like flint, and I know that I will not be put to shame.",
+    story: ["The Servant has just offered His back to the whip and His face to spitting, and in the very next breath He speaks of help, not humiliation.", "Isaiah's Servant listens where Israel would not. Morning by morning the Lord GOD opens His ear, and He does not turn back, even when obedience costs Him blows and scorn. His confidence does not rest on avoiding the pain but on the One who stands beside Him in it. The Hebrew picture is flint, the hard stone that does not crack under the hammer. Centuries later Jesus walked this road to Jerusalem with that same set face, and the shame others heaped on Him could not cling to Him, because God vindicated Him.", "What is hard in your day is not a sign that God has left you. Lean on His help, and keep walking after the One who did not turn back."],
+    studyUrl: "/isaiah/the-obedient-servant/"
+  },
   "isaiah-52-7": {
     slug: "isaiah-52-7",
     ref: "Isaiah 52:7",
@@ -1386,5 +1393,6 @@ export const dailyCalendar = {
   "2027-03-14": "isaiah-53-6",
   "2027-03-15": "1-john-4-10",
   "2027-03-16": "exodus-12-13",
-  "2027-03-17": "2-corinthians-5-21"
+  "2027-03-17": "2-corinthians-5-21",
+  "2027-03-18": "isaiah-50-7"
 };
