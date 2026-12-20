@@ -801,6 +801,13 @@ export const dailyVerses = {
     story: ["The room is quiet after the feet have been washed, Judas has gone out into the night, and Jesus has only a short time left with the Eleven.", "He calls the commandment new, though Israel had long been told to love a neighbour. What is new is the measure: as I have loved you. They have just watched that love kneel with a towel and wash the feet of the one who would betray Him, and of the one who would deny Him. It will go on to a cross by morning. This is love with a pattern to follow, and Jesus says it will be how the world knows His disciples.", "Think of one person this week who is hard to love. Start with a small act of service, the way He started with a basin."],
     studyUrl: "/john/the-washing-of-the-feet/"
   },
+  "john-15-13": {
+    slug: "john-15-13",
+    ref: "John 15:13",
+    verse: "Greater love has no one than this, that he lay down his life for his friends.",
+    story: ["It is the night before the cross, the supper is over, and Jesus tells His disciples exactly how far His love is about to go.", "Jesus has just commanded them to love one another as He has loved them, and now He names the measure of that love. The highest love does not stop at kind words or costly gifts; it gives life itself. Within hours He would do what He describes here, laying down His life of His own accord. Then He adds something astonishing: He no longer calls them servants but friends, because He has made known to them everything He heard from the Father. The love that went to the cross is the love that makes us His friends.", "You are loved by Someone who did not hold back His own life. Remain in that love today, and let it shape how you give yourself for others."],
+    studyUrl: "/john/the-vine-and-the-branches/"
+  },
   "john-15-5": {
     slug: "john-15-5",
     ref: "John 15:5",
@@ -1394,5 +1401,6 @@ export const dailyCalendar = {
   "2027-03-15": "1-john-4-10",
   "2027-03-16": "exodus-12-13",
   "2027-03-17": "2-corinthians-5-21",
-  "2027-03-18": "isaiah-50-7"
+  "2027-03-18": "isaiah-50-7",
+  "2027-03-19": "john-15-13"
 };
