@@ -1053,6 +1053,13 @@ export const dailyVerses = {
     story: ["David has just said that the LORD does not repay us as our sins deserve, and now he reaches for the widest distance he can picture.", "Heaven above the earth measures the height of God's loving devotion; east and west measure how far our guilt has been carried. The sunrise and the sunset mark the edges of every horizon, and the two never meet. Forgiveness here is not a debt filed away to be read out later. It is removal. The same covenant love that spared Israel would carry our transgressions to the cross, where Christ bore them away for good.", "If an old failure keeps returning to accuse you this Lent, send it back where God has sent it. He is not keeping the record you keep."],
     studyUrl: "/psalms/psalm-103/"
   },
+  "psalm-118-22": {
+    slug: "psalm-118-22",
+    ref: "Psalm 118:22",
+    verse: "The stone the builders rejected has become the cornerstone.",
+    story: ["Tomorrow the crowds will sing this psalm as Jesus rides into Jerusalem, and within a week He will quote this very line back to the men planning His death.", "Psalm 118 is a song of thanksgiving from one the LORD rescued from death, sung at the gates of the temple. At its height comes a picture from the building site: a stone the builders looked over and threw aside turns out to be the head of the corner, the stone that sets the line and bears the weight of the whole house. The next verse says who did it: this is from the LORD. Jesus took the line as His own in the temple courts, and the apostles preached it of Him: rejected by men, raised by God, the foundation of everything He is building.", "What the world discards, God can make the cornerstone. Build your day on the One who was rejected for you."],
+    studyUrl: "/psalms/psalm-118/"
+  },
   "psalm-118-24": {
     slug: "psalm-118-24",
     ref: "Psalm 118:24",
@@ -1402,5 +1409,6 @@ export const dailyCalendar = {
   "2027-03-16": "exodus-12-13",
   "2027-03-17": "2-corinthians-5-21",
   "2027-03-18": "isaiah-50-7",
-  "2027-03-19": "john-15-13"
+  "2027-03-19": "john-15-13",
+  "2027-03-20": "psalm-118-22"
 };
