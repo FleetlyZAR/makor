@@ -689,6 +689,13 @@ export const dailyVerses = {
     story: ["Right after the Servant has borne the sins of many, Isaiah throws the doors open and calls every thirsty soul to come.", "The call has two movements. First a turning away: the wicked leave their own road, and the unrighteous let go of their own way of thinking, the plans and excuses they have trusted. Then a turning toward: they come back to the LORD. And the welcome is already waiting. He will have compassion; He will freely pardon, abundantly and without price, because the Servant of chapter 53 has already paid. God's thoughts are higher than ours here too: we expect a slow and grudging mercy, and He gives a full one.", "Whatever road you need to leave this Lent, turn and come home. The pardon is larger than the wandering."],
     studyUrl: "/isaiah/an-invitation-to-the-thirsty/"
   },
+  "isaiah-56-7": {
+    slug: "isaiah-56-7",
+    ref: "Isaiah 56:7",
+    verse: "I will bring them to My holy mountain and make them joyful in My house of prayer. Their burnt offerings and sacrifices will be accepted on My altar, for My house will be called a house of prayer for all the nations.\u201d",
+    story: ["To the foreigner who feared being shut out, and to the eunuch who called himself a dry tree, God answers with an open door.", "He does not say they may stand at the edge and watch. He will bring them in Himself, make them glad, and receive what they lay on His altar. The house was always meant to be wider than one people. Centuries later, in the week of His death, Jesus stood in the temple courts, drove out the buyers and sellers, and spoke these very words. He was on His way to the cross, where He would open the way to the Father for people of every nation.", "If you have ever felt like an outsider with God, hear who does the bringing. Come in and pray; there is joy in His house for you."],
+    studyUrl: "/isaiah/salvation-for-the-foreigner/"
+  },
   "isaiah-60-1": {
     slug: "isaiah-60-1",
     ref: "Isaiah 60:1",
@@ -815,6 +822,13 @@ export const dailyVerses = {
     story: ["Jesus says it on the way to Gethsemane, to eleven men who will soon scatter, and He chooses a picture they could see on any hillside.", "A branch does not strain to produce grapes. It stays joined to the vine, and the life of the vine does the work. Jesus says the same of those who remain in Him: they will bear much fruit, and the fruit is His doing as much as theirs. Then comes the plain warning, that apart from Him they can do nothing. It is not an insult. It is the relief of learning that the whole weight was never meant to rest on us.", "Before you begin your list today, stay close to Him first. Everything else grows from there."],
     studyUrl: "/john/the-vine-and-the-branches/"
   },
+  "john-19-30": {
+    slug: "john-19-30",
+    ref: "John 19:30",
+    verse: "When Jesus had received the sour wine, He said, \u201cIt is finished.\u201d And bowing His head, He yielded up His spirit.",
+    story: ["It is the cry of a dying man, and yet it is not a cry of defeat.", "In Greek it is a single word, tetelestai: it is completed, brought to its goal. Everything the Father gave Him to do, He has done. The Scriptures are fulfilled, and the price of our sin is paid. John notices that the sour wine was lifted to Him on hyssop, the plant that once marked Israel's doorframes with the blood of the Passover lamb. Then Jesus bows His head and gives up His spirit. No one takes His life from Him; the true Lamb lays it down.", "There is nothing left for you to add. Stand still at the cross today, and rest in what He has finished."],
+    studyUrl: "/john/the-crucifixion-and-burial/"
+  },
   "john-6-35": {
     slug: "john-6-35",
     ref: "John 6:35",
@@ -892,6 +906,13 @@ export const dailyVerses = {
     story: ["Simeon had waited his whole life in the temple, and one afternoon a young couple walked in with their firstborn.", "He takes the child in his arms and speaks as a sentry finally relieved of his watch. The Lord has kept His promise, so Simeon may depart in peace. The reason is not a doctrine but a person: his own eyes have seen God's salvation. A baby brought with the offering of the poor is the rescue Israel has longed for, and an old man is content to go now that he has held it.", "Faith waits, sometimes for years. When the waiting is long, remember that God keeps His word on His own good schedule."],
     studyUrl: "/luke/the-presentation-and-the-boy-jesus/"
   },
+  "luke-22-19": {
+    slug: "luke-22-19",
+    ref: "Luke 22:19",
+    verse: "And He took the bread, gave thanks and broke it, and gave it to them, saying, \u201cThis is My body, given for you; do this in remembrance of Me.\u201d",
+    story: ["On the night He was betrayed, with the betrayer's hand on the same table, Jesus took bread and gave thanks.", "It was Passover, the meal that remembered how the blood of a lamb had sheltered Israel in Egypt. Jesus takes the bread of that meal and speaks of Himself. His body will be given, and given for them: for Peter, who would deny Him, and for friends who would soon be arguing over which of them was the greatest. Then He asks them to keep doing this and to remember. The Greek word means more than nostalgia; it calls His saving death to mind so that His people live from it again.", "Before you do anything for Him today, receive what He has given for you. Then go and serve someone the way He served."],
+    studyUrl: "/luke/the-last-supper/"
+  },
   "luke-9-51": {
     slug: "luke-9-51",
     ref: "Luke 9:51",
@@ -920,6 +941,13 @@ export const dailyVerses = {
     story: ["Two disciples had just asked for the best seats in the kingdom, and Jesus answered by describing His own death.", "The Son of Man holds all authority, yet He did not come to be waited on. He came to serve, and the service reached all the way to the cross, where He gave His life as a ransom. A ransom is the price paid to set captives free, and He paid it for many. Greatness in His kingdom looks nothing like the greatness the disciples were chasing.", "Look for one small act of service today that no one will notice. It is the road He walked."],
     studyUrl: "/mark/james-and-john-and-bartimaeus/"
   },
+  "mark-12-43": {
+    slug: "mark-12-43",
+    ref: "Mark 12:43-44",
+    verse: "Jesus called His disciples to Him and said, \u201cTruly I tell you, this poor widow has put more than all the others into the treasury. For they all contributed out of their surplus, but she out of her poverty has put in all she had to live on.\u201d",
+    story: ["In the last days before the cross, Jesus sits down opposite the temple treasury and watches people give.", "Many rich people put in large amounts. Then a poor widow drops in two small copper coins, worth almost nothing. Jesus calls His disciples over, because they might easily have missed her. By His measure she has given more than everyone else, for the others gave what they would never miss, and she gave what she needed to live. He weighs the heart, and hers has held nothing back from God. Within days He too would give everything, His own life, for us.", "What you have to offer today may look small. He sees it, and He knows what it cost you."],
+    studyUrl: "/mark/the-tenants-and-the-widows-mite/"
+  },
   "matthew-1-21": {
     slug: "matthew-1-21",
     ref: "Matthew 1:21",
@@ -947,6 +975,13 @@ export const dailyVerses = {
     verse: "asking, \u201cWhere is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.\u201d",
     story: ["Strangers from the east arrive in Jerusalem asking where to find a king no one in the city had mentioned.", "The Magi had seen a star and understood it meant a King of the Jews had been born. They came to worship Him, not to inspect Him. Matthew sets their joy beside Herod's fear and the indifference of the experts in the city, who knew where the Messiah was to be born and did not go. From His cradle onward, Jesus is worshipped by some from far away and unwelcome to those close by.", "Epiphany asks whether we will go and worship. The light has come into the world; let us come to Him."],
     studyUrl: "/matthew/the-visit-of-the-magi/"
+  },
+  "matthew-21-9": {
+    slug: "matthew-21-9",
+    ref: "Matthew 21:9",
+    verse: "The crowds that went ahead of Him and those that followed were shouting: \u201cHosanna to the Son of David!\u201d \u201cBlessed is He who comes in the name of the Lord!\u201d \u201cHosanna in the highest!\u201d",
+    story: ["On the road down from the Mount of Olives, a crowd walking in front of Jesus and a crowd walking behind Him find themselves singing the same song.", "Cloaks and branches cover the road as He rides in on a borrowed donkey. The people reach for the words of Psalm 118, the song Israel sang at the great feasts, and give them to Jesus. Hosanna is Hebrew for save now, a plea that had become a shout of praise. They hail Him as the Son of David, the promised King, and bless Him as the One who comes in the Lord's name. They are more right than they know: within the week He will save, not by the sword, but by His cross.", "Make their cry your prayer this morning. Ask the gentle King to save you now, and then praise Him for the salvation He has already won."],
+    studyUrl: "/matthew/the-triumphal-entry/"
   },
   "matthew-22-37": {
     slug: "matthew-22-37",
@@ -1122,6 +1157,13 @@ export const dailyVerses = {
     verse: "Wait patiently for the LORD; be strong and courageous. Wait patiently for the LORD!",
     story: ["David has just spoken of seeing the goodness of the LORD, and then he turns and speaks to his own heart.", "He says wait twice, and between the two he says be strong. The psalm does not pretend that fear is gone; enemies are still near and David still needs help. Yet waiting here is not drifting. It is a settled courage that keeps looking to the LORD because the LORD is the light and salvation named at the start of the psalm. God's goodness is worth the delay.", "If you are tired of waiting, talk to your own heart as David did, and say it a second time."],
     studyUrl: "/psalms/psalm-027/"
+  },
+  "psalm-31-14": {
+    slug: "psalm-31-14",
+    ref: "Psalm 31:14-15",
+    verse: "But I trust in You, O LORD; I say, \"You are my God.\" My times are in Your hands; deliver me from my enemies and from those who pursue me.",
+    story: ["David has just said there is terror on every side; his next words begin with but.", "His friends flee when they see him in the street, and his enemies are plotting to take his life. None of that has changed when he turns to the LORD and calls Him my God. His times, the good days and the dreadful ones, do not lie in the hands of the people hunting him. They lie in God's hands, so he can ask plainly to be rescued. Earlier in this same psalm he commits his spirit into those hands, and Jesus prayed those words as He died, trusting His Father to the end.", "You do not know all that this day holds, but you know whose hands hold it. Tell Him so: You are my God."],
+    studyUrl: "/psalms/psalm-031/"
   },
   "psalm-32-5": {
     slug: "psalm-32-5",
@@ -1410,5 +1452,11 @@ export const dailyCalendar = {
   "2027-03-17": "2-corinthians-5-21",
   "2027-03-18": "isaiah-50-7",
   "2027-03-19": "john-15-13",
-  "2027-03-20": "psalm-118-22"
+  "2027-03-20": "psalm-118-22",
+  "2027-03-21": "matthew-21-9",
+  "2027-03-22": "isaiah-56-7",
+  "2027-03-23": "mark-12-43",
+  "2027-03-24": "psalm-31-14",
+  "2027-03-25": "luke-22-19",
+  "2027-03-26": "john-19-30"
 };
