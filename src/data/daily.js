@@ -843,6 +843,13 @@ export const dailyVerses = {
     story: ["Jeremiah's lament is full of ruin, and then, in the middle of it, one steady sentence about goodness.", "The writer has described pain in plain and bitter terms. But he chooses to call to mind the LORD's steadfast love and unfailing mercies, and from that ground he draws a quiet conclusion: God is good to those who wait for Him and to the soul that seeks Him. Waiting here is not wasted time. It is the posture in which people meet a God who draws near and says, do not be afraid.", "Seeking is itself a kind of answer. Wait on Him today, even if all you can offer is a tired and open hand."],
     studyUrl: "/lamentations/the-prophets-grief-and-hope/"
   },
+  "lamentations-3-26": {
+    slug: "lamentations-3-26",
+    ref: "Lamentations 3:26",
+    verse: "It is good to wait quietly for the salvation of the LORD.",
+    story: ["Between the cross and the empty tomb lies a whole day when nothing seems to happen, and an old lament knows how to sit in it.", "The man speaking in Lamentations has not been rescued yet. Jerusalem is in ruins, and he has tasted bitter grief. But he has called to mind the mercies of the LORD, and so he can say that waiting is good. In Hebrew, this verse and the ones on either side of it all begin with the same word: good. His quiet is not despair. It is trust that has run out of things to do. Centuries later, the women who had followed Jesus saw Him laid in a tomb, then went home and rested on the Sabbath. They could not see it, but the salvation of the LORD was very near.", "If you are in the silent day between the loss and the answer, you do not have to fill it. Wait for Him; He has not forgotten you."],
+    studyUrl: "/lamentations/the-prophets-grief-and-hope/"
+  },
   "lamentations-3-40": {
     slug: "lamentations-3-40",
     ref: "Lamentations 3:40",
@@ -1458,5 +1465,6 @@ export const dailyCalendar = {
   "2027-03-23": "mark-12-43",
   "2027-03-24": "psalm-31-14",
   "2027-03-25": "luke-22-19",
-  "2027-03-26": "john-19-30"
+  "2027-03-26": "john-19-30",
+  "2027-03-27": "lamentations-3-26"
 };
