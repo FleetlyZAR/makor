@@ -1004,6 +1004,13 @@ export const dailyVerses = {
     story: ["In a garden of olive presses on the night He was betrayed, Jesus leaves His closest friends behind and goes a little farther alone.", "He falls to the ground and calls God My Father. The cup He asks to be spared is the cup the prophets spoke of: the judgment due to sinners. His sorrow is real, and He does not hide it. Yet He does not stop at the request. He places His own will under the Father's, and in that surrender He chooses the cross. What Adam refused in a garden, the Son gives in a garden: obedience, for us.", "Bring God your honest fear today, and then pray the words He prayed. Not as I will, but as You will."],
     studyUrl: "/matthew/gethsemane-and-the-arrest/"
   },
+  "matthew-28-6": {
+    slug: "matthew-28-6",
+    ref: "Matthew 28:6",
+    verse: "He is not here; He has risen, just as He said! Come, see the place where He lay.",
+    story: ["Two women came at dawn to see a grave, and an angel sitting on the rolled stone told them they had come to the wrong place for Jesus.", "The angel knows exactly whom they are looking for: Jesus, who was crucified. He does not soften the cross; he announces what God has done after it. The Greek says He has been raised: the Father has raised His Son and broken the hold of death. None of it should have been a surprise, because Jesus had told His disciples plainly that He would be killed and on the third day be raised. Then comes a kind invitation, to step closer and look at the empty place for themselves. The women leave afraid and full of joy, and on the road they meet Him alive.", "Every word Jesus has spoken to you rests on the word He kept that morning. Come and look, then go into this day with joy: He is alive."],
+    studyUrl: "/matthew/the-resurrection/"
+  },
   "matthew-4-19": {
     slug: "matthew-4-19",
     ref: "Matthew 4:19",
@@ -1466,5 +1473,6 @@ export const dailyCalendar = {
   "2027-03-24": "psalm-31-14",
   "2027-03-25": "luke-22-19",
   "2027-03-26": "john-19-30",
-  "2027-03-27": "lamentations-3-26"
+  "2027-03-27": "lamentations-3-26",
+  "2027-03-28": "matthew-28-6"
 };
