@@ -920,6 +920,13 @@ export const dailyVerses = {
     story: ["On the night He was betrayed, with the betrayer's hand on the same table, Jesus took bread and gave thanks.", "It was Passover, the meal that remembered how the blood of a lamb had sheltered Israel in Egypt. Jesus takes the bread of that meal and speaks of Himself. His body will be given, and given for them: for Peter, who would deny Him, and for friends who would soon be arguing over which of them was the greatest. Then He asks them to keep doing this and to remember. The Greek word means more than nostalgia; it calls His saving death to mind so that His people live from it again.", "Before you do anything for Him today, receive what He has given for you. Then go and serve someone the way He served."],
     studyUrl: "/luke/the-last-supper/"
   },
+  "luke-24-32": {
+    slug: "luke-24-32",
+    ref: "Luke 24:32",
+    verse: "They asked each other, \u201cWere not our hearts burning within us as He spoke with us on the road and opened the Scriptures to us?\u201d",
+    story: ["Two tired disciples sit at a table in Emmaus with broken bread in front of them, and the guest who broke it has just vanished from their sight.", "Only now do they understand the walk. They had left Jerusalem with sad faces, telling a stranger that their hope had been crucified. He answered by beginning with Moses and all the Prophets, showing them that the Christ had to suffer and then enter His glory. They did not yet know who He was, but something had already caught fire. The Greek word Luke uses for opening the Scriptures is the same one he uses for their eyes being opened at the table. The risen Jesus did both.", "You may walk some of today without recognizing how near He is. Open the Scriptures anyway, and ask Him to open them to you."],
+    studyUrl: "/luke/the-road-to-emmaus/"
+  },
   "luke-9-51": {
     slug: "luke-9-51",
     ref: "Luke 9:51",
@@ -1474,5 +1481,6 @@ export const dailyCalendar = {
   "2027-03-25": "luke-22-19",
   "2027-03-26": "john-19-30",
   "2027-03-27": "lamentations-3-26",
-  "2027-03-28": "matthew-28-6"
+  "2027-03-28": "matthew-28-6",
+  "2027-03-29": "luke-24-32"
 };
