@@ -626,6 +626,13 @@ export const dailyVerses = {
     story: ["Isaiah looks at a royal family cut down like a felled tree, and sees a green shoot coming up out of the stump.", "Jesse was the father of David, and his line had fallen low. Yet the LORD promises a new Branch from those roots, one who will bear fruit. The Spirit rests on this shoot, who judges with perfect righteousness and brings a peace that heals even creation's violence. What looks dead in the history of Israel is not dead to God. He is patient with stumps.", "Where something in your life looks cut off, watch the stump. God is able to bring a shoot from it."],
     studyUrl: "/isaiah/the-shoot-from-jesse/"
   },
+  "isaiah-25-8": {
+    slug: "isaiah-25-8",
+    ref: "Isaiah 25:8",
+    verse: "He will swallow up death forever. The Lord GOD will wipe away the tears from every face and remove the disgrace of His people from the whole earth. For the LORD has spoken.",
+    story: ["Isaiah has just described a shattered earth, and then he lifts his eyes to a mountain where God is setting a table for all peoples.", "A shroud lies over every nation at that feast, because death has touched every family on earth. The LORD does not simply lift the cloth. He swallows it, and then He swallows death itself. The mighty God who does this also bends close enough to wipe the tears from each face, and He takes away the shame His people have carried. Centuries later, Paul reached for this very promise when he wrote about the resurrection: death has been swallowed up in victory. The empty tomb of Jesus is where that victory broke into the open.", "If you are grieving someone today, your tears are not hidden from Him. Death does not get the last word: the LORD has spoken."],
+    studyUrl: "/isaiah/praise-for-deliverance/"
+  },
   "isaiah-26-3": {
     slug: "isaiah-26-3",
     ref: "Isaiah 26:3",
@@ -1482,5 +1489,6 @@ export const dailyCalendar = {
   "2027-03-26": "john-19-30",
   "2027-03-27": "lamentations-3-26",
   "2027-03-28": "matthew-28-6",
-  "2027-03-29": "luke-24-32"
+  "2027-03-29": "luke-24-32",
+  "2027-03-30": "isaiah-25-8"
 };
