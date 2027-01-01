@@ -367,6 +367,13 @@ export const dailyVerses = {
     story: ["Paul wrote about love to a church that was proud of its gifts and quarrelling over them.", "Love, he says, is patient and kind. Then he lists what it refuses to do: it does not envy, it does not brag, it does not swell with self-importance. Notice that Paul describes love mostly by its actions, not its feelings. In a divided congregation, each phrase is a quiet rebuke and a pattern to follow. It is also a portrait of Christ.", "Pick one of these today, perhaps patience, and practise it on the person who tests you most."],
     studyUrl: "/1-corinthians/the-way-of-love/"
   },
+  "1-corinthians-15-20": {
+    slug: "1-corinthians-15-20",
+    ref: "1 Corinthians 15:20",
+    verse: "But Christ has indeed been raised from the dead, the firstfruits of those who have fallen asleep.",
+    story: ["For eight verses Paul has let the Corinthians stare at a world where the grave wins, and then he turns it all with one word: but.", "If Christ were still dead, he has told them, preaching would be empty, faith would be futile, and those who died trusting Him would simply be lost. Then comes the plain fact: He has been raised. Paul calls Him the firstfruits, the first of the crop, which Israel brought to God while the rest still stood in the field. The first sheaf was never the whole harvest; it was the sign that more was coming. So the empty tomb is not only good news about Jesus. All who belong to Him will be raised as well, at His coming.", "If you carry the name of someone who died in Christ, carry this beside it: the harvest has already begun."],
+    studyUrl: "/1-corinthians/the-resurrection-of-the-dead/"
+  },
   "1-john-1-9": {
     slug: "1-john-1-9",
     ref: "1 John 1:9",
@@ -1490,5 +1497,6 @@ export const dailyCalendar = {
   "2027-03-27": "lamentations-3-26",
   "2027-03-28": "matthew-28-6",
   "2027-03-29": "luke-24-32",
-  "2027-03-30": "isaiah-25-8"
+  "2027-03-30": "isaiah-25-8",
+  "2027-03-31": "1-corinthians-15-20"
 };
