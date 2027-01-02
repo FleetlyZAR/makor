@@ -535,6 +535,13 @@ export const dailyVerses = {
     story: ["Ezekiel spoke these words to exiles in Babylon, a people whose city lay in ruins because their hearts had turned hard toward God.", "The LORD does not tell them to try harder. He promises to do the work Himself, and not because they had earned it: for the sake of His own holy name. A heart of stone cannot feel, cannot respond, cannot love; no amount of effort softens it. So God says He will take it out and give a living heart in its place, and in the next breath He promises His own Spirit within them. Jesus pointed Nicodemus back to this promise when He spoke of being born again, and it is fulfilled in the new covenant sealed by His blood.", "Repentance is not making yourself new. It is bringing God the hard places and asking Him to do what only He can."],
     studyUrl: "/ezekiel/a-new-heart-and-a-new-spirit/"
   },
+  "ezekiel-37-5": {
+    slug: "ezekiel-37-5",
+    ref: "Ezekiel 37:5",
+    verse: "This is what the Lord GOD says to these bones: I will cause breath to enter you, and you will come to life.",
+    story: ["Ezekiel stands in a valley floor covered with bones, very many and very dry, and God tells him to preach to them.", "The bones are the house of Israel in exile, a people who were saying that their hope had perished. God does not argue with how dead things look. He speaks to what cannot hear, and promises it breath. The Hebrew word is ruach: breath, wind, and Spirit in one, and a few verses later God says plainly that He will put His own Spirit in His people, and they will live. The bones supply nothing; the word and the breath are all His. In Easter week we know how far that promise reaches, because Jesus has walked out of His own grave.", "Bring Him the thing you have stopped hoping for. It is not too dry for the God who gives breath."],
+    studyUrl: "/ezekiel/the-valley-of-dry-bones-and-one-nation/"
+  },
   "galatians-2-20": {
     slug: "galatians-2-20",
     ref: "Galatians 2:20",
@@ -1498,5 +1505,6 @@ export const dailyCalendar = {
   "2027-03-28": "matthew-28-6",
   "2027-03-29": "luke-24-32",
   "2027-03-30": "isaiah-25-8",
-  "2027-03-31": "1-corinthians-15-20"
+  "2027-03-31": "1-corinthians-15-20",
+  "2027-04-01": "ezekiel-37-5"
 };
